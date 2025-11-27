@@ -1,0 +1,6 @@
+py_binary(
+    name = "py_requests_app",
+    srcs = glob(["**/*.py"]),
+    main = "Test.py",  # replace with actual main Python file
+    deps = [],
+)
